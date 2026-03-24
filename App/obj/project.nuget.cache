@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "FP73g4XpetA=",
+  "success": true,
+  "projectFilePath": "D:\\jeu de point\\App\\App.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Tsanta\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.0\\microsoft.extensions.dependencyinjection.abstractions.10.0.0.nupkg.sha512",
+    "C:\\Users\\Tsanta\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.0\\microsoft.extensions.logging.abstractions.10.0.0.nupkg.sha512",
+    "C:\\Users\\Tsanta\\.nuget\\packages\\npgsql\\10.0.2\\npgsql.10.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}
